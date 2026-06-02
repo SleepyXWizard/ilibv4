@@ -1,0 +1,21 @@
+{
+  "name": "The Arcane Archive",
+  "short_name": "Arcane",
+  "description": "An offline-first magical personal library. Your books, your journey, your Familiar.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c1222",
+  "theme_color": "#1e3a5f",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='192' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c1222' rx='6'/%3E%3Cpath d='M4 6C4 6 8 4 16 4s12 2 12 2v20s-4-2-12-2-12 2-12 2z' fill='none' stroke='%23d4af37' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M16 4v20' stroke='%23d4af37' stroke-width='1.5' opacity='0.4'/%3E%3Cpath d='M16 8l4-2v8l-4 2' stroke='%23d4af37' stroke-width='1.5' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c1222' rx='6'/%3E%3Cpath d='M4 6C4 6 8 4 16 4s12 2 12 2v20s-4-2-12-2-12 2-12 2z' fill='none' stroke='%23d4af37' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M16 4v20' stroke='%23d4af37' stroke-width='1.5' opacity='0.4'/%3E%3Cpath d='M16 8l4-2v8l-4 2' stroke='%23d4af37' stroke-width='1.5' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
